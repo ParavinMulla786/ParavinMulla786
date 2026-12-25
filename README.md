@@ -1,18 +1,33 @@
 # 👋 Hi, I'm Paravin Mulla
 
-### MERN Stack Developer | React.js | JavaScript | Node.js | Core Java
+### 💻 MERN Stack Developer | React.js | JavaScript | Node.js | Core Java
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=800&color=0B7285&center=true&vCenter=true&width=850&lines=MERN+Stack+Developer;React.js+%26+Redux+Toolkit;Frontend+%26+Backend+Development;Node.js+%26+Express.js;Building+Real-World+Applications](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&pause=800\&color=0B7285\&center=true\&vCenter=true\&width=850\&lines=MERN+Stack+Developer;React.js+%26+Redux+Toolkit;Frontend+%26+Backend+Development;Node.js+%26+Express.js;Building+Real-World+Applications)" alt="Typing SVG" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=800&color=0B7285&center=true&vCenter=true&width=850&lines=MERN+Stack+Developer;React.js+%26+Redux+Toolkit;Frontend+%26+Backend+Development;Node.js+%26+Express.js;Building+Real-World+Applications" alt="Typing SVG" />
+</p>
 
-\<p align="center">   \<a href="YOUR_PORTFOLIO_URL">     \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="mailto\:paravinmulla2004\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/paravin-mulla-bb2abb2b7/](https://www.linkedin.com/in/paravin-mulla-bb2abb2b7/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/ParavinMulla786](https://github.com/ParavinMulla786)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://paravin-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:paravinmulla2004@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/paravin-mulla-bb2abb2b7/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/ParavinMulla786">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a **Computer Science and Engineering graduate (2026)** with 6 months of hands-on experience in MERN Stack development through an internship at Scalefull Technologies.
+I'm a **Computer Science and Engineering graduate (2026)** with 6 months of hands-on MERN Stack development experience through an internship at Scalefull Technologies.
 
-I enjoy developing responsive web applications, building reusable React components, integrating RESTful APIs, managing application state, and implementing secure backend functionality.
+I enjoy building responsive web applications, developing reusable React components, integrating RESTful APIs, managing application state, and implementing secure backend functionality.
 
 - 🎓 **Education:** B.Tech in Computer Science & Engineering (2026)
 - 💼 **Experience:** 6 Months – MERN Stack Developer Internship
@@ -24,19 +39,21 @@ I enjoy developing responsive web applications, building reusable React componen
 - 🛠️ **Tools:** Git, GitHub, Postman, VS Code
 - 📍 **Location:** Pune, Maharashtra, India
 
-🎯 Interested in opportunities as a MERN Stack Developer, React.js Developer, Frontend Developer, Node.js Developer, or Junior Full Stack Developer.
+🎯 **Career Interests:** MERN Stack Developer, React.js Developer, Frontend Developer, Node.js Developer, and Junior Full Stack Developer.
 
 ---
 
 ## 🌐 My Portfolio
 
-\<p align="center">
-&#x20; \<a href="YOUR_PORTFOLIO_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore_My_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Explore_My_Portfolio-6C63FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio Website" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://paravin-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-Visit_Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore Portfolio" />
+  </a>
+</p>
 
 Explore my personal portfolio to learn more about my technical skills, internship experience, projects, and development journey.
+
+🔗 **Portfolio:** https://paravin-portfolio.vercel.app/
 
 ---
 
@@ -44,39 +61,39 @@ Explore my personal portfolio to learn more about my technical skills, internshi
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,java,html,css](https://skillicons.dev/icons?i=js,java,html,css)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,java,html,css" alt="Programming Languages" />
+</p>
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,redux,bootstrap,tailwind](https://skillicons.dev/icons?i=react,redux,bootstrap,tailwind)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,redux,bootstrap,tailwind" alt="Frontend Technologies" />
+</p>
 
 **Concepts:** React Hooks, React Router, Redux Toolkit, Component-Based Architecture, Props, State Management, Responsive Web Design, Flexbox, CSS Grid, Axios, API Integration.
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,spring](https://skillicons.dev/icons?i=nodejs,express,spring)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring" alt="Backend Technologies" />
+</p>
 
 **Concepts:** RESTful APIs, MVC Architecture, Middleware, CRUD Operations, JWT Authentication, Password Hashing, Role-Based Authorization.
 
 ### Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases" />
+</p>
 
 **Concepts:** MongoDB, Mongoose, MySQL, SQL Queries, Database Design, CRUD Operations.
 
 ### Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,npm](https://skillicons.dev/icons?i=git,github,postman,vscode,npm)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,npm" alt="Development Tools" />
+</p>
 
 **Additional Tools:** Axios, Browser Developer Tools, API Testing, Debugging.
 
@@ -120,7 +137,7 @@ Explore my personal portfolio to learn more about my technical skills, internshi
 
 ## 🚀 Featured Projects
 
-### 1. 🎓 EduLearn — Learning Management System
+### 🎓 1. EduLearn — Learning Management System
 
 **Tech Stack:** React.js, Redux Toolkit, Node.js, Express.js, MongoDB, JWT, Bcrypt, Multer, Cloudinary
 
@@ -139,7 +156,7 @@ A full-stack Learning Management System designed to manage online learning activ
 - RESTful API integration.
 - Responsive user interface.
 
-### 2. 🛒 Multi-Vendor E-Commerce Platform
+### 🛒 2. Multi-Vendor E-Commerce Platform
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB, JWT
 
@@ -158,7 +175,7 @@ A full-stack e-commerce application supporting multiple user roles and product m
 - Responsive React.js interface.
 - Backend REST API integration.
 
-### 3. ♻️ Smart E-Waste Collection & Management System
+### ♻️ 3. Smart E-Waste Collection & Management System
 
 **Tech Stack:** Java, Spring Boot, React.js, MongoDB, REST APIs
 
@@ -174,7 +191,7 @@ A full-stack web application designed to simplify electronic waste collection an
 - REST API integration.
 - Database-backed application workflows.
 
-### 4. 🧮 Math Expression Evaluator
+### 🧮 4. Math Expression Evaluator
 
 **Tech Stack:** JavaScript, React.js, HTML5, CSS3
 
@@ -194,15 +211,21 @@ A web-based application developed to evaluate mathematical expressions and pract
 **Bachelor of Technology (B.Tech) — Computer Science & Engineering**
 
 Nanasaheb Mahadik College of Engineering, Peth
+
 August 2022 – June 2026
+
 **CGPA: 7.5/10**
 
 **Higher Secondary Certificate (HSC)**
+
 Arts, Commerce & Science Junior College, Gotkhindi
+
 2020 – 2022 | 63%
 
 **Secondary School Certificate (SSC)**
+
 Shivaji High School, Bavachi
+
 2019 – 2020 | 91.60%
 
 ---
@@ -217,18 +240,18 @@ Shivaji High School, Bavachi
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParavinMulla786&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParavinMulla786\&theme=tokyonight)" alt="GitHub Statistics" />
-&#x20; \<img height="170" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ParavinMulla786&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ParavinMulla786\&theme=tokyonight)" alt="Most Used Languages" />
-\</p>
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParavinMulla786&theme=tokyonight" alt="GitHub Statistics" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ParavinMulla786&theme=tokyonight" alt="Most Used Languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=ParavinMulla786&theme=tokyonight](https://streak-stats.demolab.com?user=ParavinMulla786\&theme=tokyonight)" alt="GitHub Contribution Streak" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ParavinMulla786&theme=tokyonight" alt="GitHub Contribution Streak" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ParavinMulla786&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ParavinMulla786\&theme=tokyonight)" alt="GitHub Contribution Summary" />
-\</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ParavinMulla786&theme=tokyonight" alt="GitHub Contribution Summary" />
+</p>
 
 ---
 
@@ -267,12 +290,29 @@ I'm actively looking for **entry-level software development opportunities** wher
 
 I'm always interested in connecting with developers, recruiters, and technology professionals.
 
-\<p align="center">   \<a href="YOUR_PORTFOLIO_URL">     \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="mailto\:paravinmulla2004\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/paravin-mulla-bb2abb2b7/](https://www.linkedin.com/in/paravin-mulla-bb2abb2b7/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/ParavinMulla786](https://github.com/ParavinMulla786)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://paravin-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:paravinmulla2004@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/paravin-mulla-bb2abb2b7/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/ParavinMulla786">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
 ## 👀 Profile Visitors
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=ParavinMulla786&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=ParavinMulla786\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Visitors" /> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ParavinMulla786&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Visitors" />
+</p>
 
-\<p align="center">   ⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me. \</p>
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.
+</p>
